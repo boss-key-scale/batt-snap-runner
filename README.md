@@ -1,0 +1,1 @@
+Parses a TOML config while skipping # comment lines to run battery-aware rsync snapshots and log plain text status lines.
